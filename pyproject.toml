@@ -37,7 +37,7 @@ dependencies = [
     # but unused — small wheel-size cost in exchange for one fewer pip
     # command in the multilingual setup path.
     "huggingface_hub>=1.0",
-    "tokenizers>=0.23",
+    "tokenizers>=0.14",
     "numpy>=2.0",
     # Tier 6a content-date extraction uses dateutil for natural-language
     # date parsing (filename + content body branches). It happens to install
